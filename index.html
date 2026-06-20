@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>كل سنة وانت طيب يا جيمي 🎉</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- LOCK SCREEN -->
+  <div id="lock-screen" class="lock-screen">
+    <div class="lock-pattern"></div>
+    <div class="lock-card">
+      <div class="lock-icon">🎁</div>
+      <p class="lock-eyebrow">هدية خاصة</p>
+      <h1 class="lock-title">دي ليك يا جيمي</h1>
+      <p class="lock-sub">الموقع ده اتقفل بمفتاح واحد بس... تاريخ ميلادك. اكتبه تحت وافتح الهدية</p>
+
+      <form id="lock-form" class="lock-form" autocomplete="off">
+        <input
+          type="text"
+          id="pw-input"
+          class="lock-input"
+          placeholder="يوم / شهر / سنة"
+          inputmode="numeric"
+          autocomplete="off"
+        />
+        <button type="submit" class="lock-btn">افتح الهدية</button>
+      </form>
+
+      <p id="lock-error" class="lock-error"></p>
+      <p class="lock-hint">الصيغة كده مثلاً: 19/6/2003</p>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main id="content" class="content is-hidden">
+
+    <audio id="bgm" loop preload="auto">
+      <source src="Albumaty.Com_rysha_kwsta_w_smarh_ayd_mylady.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-img-wrap hero-reveal">
+        <img src="الصور/الرءيسية.jpeg" alt="جيمي" class="hero-img" />
+      </div>
+      <p class="eyebrow hero-reveal">يوم مخصوص ليك بس</p>
+      <h1 class="hero-title hero-reveal">
+        كل سنة وانت طيب
+        <span class="accent">يا جيمي</span>
+      </h1>
+
+      <div class="age-box hero-reveal">
+        <span class="age-number" id="age-number">0</span>
+        <span class="age-label">سنة من العمر الحلو</span>
+      </div>
+
+      <p class="hero-date hero-reveal">من 19 يونيو 2003 لحد النهارده 🎂</p>
+
+      <div class="scroll-cue hero-reveal">
+        <span>وفيه كلام كتير لسه</span>
+        <span class="scroll-arrow">↓</span>
+      </div>
+    </section>
+
+    <!-- LETTER FROM AHMED -->
+    <section class="letter-section">
+      <h2 class="section-title">كلمتين من قلبي</h2>
+      <div class="letter-card">
+        <span class="quote-mark">“</span>
+
+        <div class="letter-body" id="letter-body">
+          <p class="letter-p">مش عارف أبدأ الكلام منين، بس هقولها زي ما هي: في الدنيا ناس قليلة جداً لما بتتعرف عليهم بتحس إن في حاجة اتغيرت للأحسن... وأنت من الناس دي بالنسبة لي.</p>
+
+          <p class="letter-p">من أول يوم دخلت فيه الشغل وأنا شوفتك ابن اصول وجدع، بس عمرك ما اتنططت عليا؛ بالعكس، علمتني كتير ووقفت جنبي وكنت من أجدع وأجدد الناس اللي قابلتها في المكان ده. وموجود في كل وقت، ده غير العيش والملح وانا عمتا مبكلش مع حد الا لو واثق انه هيصون وانت نعم الصاحب.</p>
+
+          <p class="letter-p">كنت من أكتر الناس اللي بتضحكني حتى وأنا قرفان، وبرغم كل السحل واللخبطة اللي في الدنيا، ضحكتك لسه هي هي نفس ضحكتك وصافية زي زمان.</p>
+
+          <p class="letter-p">كل سنة بتعدي وأنت بتكبر، وأنا بشهد إنك بتكبر صح: قلبك لسه طيب ونضيف، وعقلك بقى أهدى وأوزن. وده أصلاً اللي بيخليك جيمي اللي بحبه 😄</p>
+
+          <p class="letter-p">النهارده يومك أنت وبس، ومش محتاج رغي كتير، كفاية نقول بكل بساطة: كل سنة وأنت طيب يا جيمي. ربنا يديك صحة تكسر الدنيا، وفلوس تروق عليك وتزيد وتحقق كل اللى نفسك فيه، وقلب يفضل مبسوط ومرتاح على طول، وتكبر في شغلك كمان وكمان وتوصل لأعلى المناصب اللي تستاهلها.</p>
+
+          <p class="letter-p">ومهما الدنيا سحلتنا أو بعدتنا الأيام، خليك متأكد ومطمن إن ليك اخ معاك من غير ما تفكر مرتين. عيد ميلاد سعيد يا أغلى صاحب وأجدع زميل، وربنا يخليك ليا ولكل اللي بيحبوك. 🤍</p>
+        </div>
+
+        <p class="letter-sign">أخوك: <span class="editable">أحمد نزيه</span></p>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+      <h2 class="section-title">لحظات نفتكرها</h2>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <!-- CUSTOM AUDIO PLAYER -->
+    <section class="player-section">
+      <div class="player-card" id="audio-player">
+        <button id="player-btn" class="player-btn" aria-label="تشغيل/إيقاف">
+          <span id="player-icon">▶</span>
+        </button>
+        <div class="player-info">
+          <span class="player-title">أغنية الذكريات</span>
+          <div class="player-bar-wrap">
+            <div class="player-bar" id="player-bar">
+              <div class="player-progress" id="player-progress"></div>
+            </div>
+            <span class="player-time" id="player-time">0:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONFETTI BUTTON -->
+    <section class="celebrate-section">
+      <button id="celebrate-btn" class="celebrate-btn">احتفل 🎉</button>
+      <canvas id="confetti-canvas"></canvas>
+    </section>
+
+    <footer class="footer">
+      <p>صنعت بكل حب ليك يا جيمي 🤍</p>
+    </footer>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox is-hidden">
+    <button class="lightbox-close" id="lb-close">&times;</button>
+    <button class="lightbox-nav left" id="lb-prev">‹</button>
+    <button class="lightbox-nav right" id="lb-next">›</button>
+    <img class="lightbox-img" id="lb-img" src="" alt="" />
+    <div class="lightbox-counter" id="lb-counter"></div>
+  </div>
+
+  <!-- LIBRARIES -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r150/three.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
